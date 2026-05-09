@@ -1,0 +1,6 @@
+{'coord': {'lon': -104.9847, 'lat': 39.7392}, 
+'weather': [{'id': 500, 'main': 'Rain', 'description': 'light rain', 'icon': '10d'}], 
+'base': 'stations', 'main': {'temp': 284.19, 'feels_like': 283.05, 'temp_min': 282.95, 'temp_max': 285.25, 'pressure': 1001, 'humidity': 65, 'sea_level': 1001, 'grnd_level': 823}, 
+'visibility': 10000, 'wind': {'speed': 1.79, 'deg': 148, 'gust': 3.58}, 'rain': {'1h': 0.39}, 'clouds': {'all': 100}, 'dt': 1777252707, 
+'sys': {'type': 2, 'id': 2106186, 'country': 'US', 'sunrise': 1777205200, 'sunset': 1777254508}, 'timezone': -21600, 'id': 5419384, 'name': 'Denver', 'cod': 200}
+<Response [200 OK]>
